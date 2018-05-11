@@ -15,3 +15,8 @@ Conclusively, I successfully accomplished my project. It is disappointed that Ar
 And the videos below are my demo videos.
 
 ##### Works Cited:
+http://playground.arduino.cc/Code/Stopwatch
+https://www.arduino.cc/en/Tutorial/Button
+https://www.arduino.cc/en/tutorial/switch
+https://www.youtube.com/watch?v=Q9OhOZTY9oI
+http://tutorial45.com/building-an-arduino-countdown-timer/
