@@ -15,8 +15,8 @@ And then, I would like to share the roadblocks and difficulties during the proce
 Conclusively, I successfully accomplished my project. It is disappointed that Arduino could not save statistics or I did not find the way to save it. It is a pity that I did not achieve my challenging point. I will continue looking for this way on Arduino in the future and try my best to achieve this point.
 
 And the videos below are my demo videos.
-[Final_Personal_Project_video_1](https://github.com/HarryFengwei/Final_Personal_Project/blob/master/final_personal_project_video.mp4)
-[Final_Personal_Project_video_2](https://github.com/HarryFengwei/Final_Personal_Project/blob/master/final_personal_project_video_2.mp4)
+[Final_Personal_Project_video_1](https://www.youtube.com/watch?v=6q690OvwkmY)
+[Final_Personal_Project_video_2](https://www.youtube.com/watch?v=LjXsyiRdw74)
 ##### Works Cited:
 http://playground.arduino.cc/Code/Stopwatch
 
